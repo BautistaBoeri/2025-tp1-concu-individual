@@ -1,0 +1,30 @@
+# Rust
+/target/
+Cargo.lock
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Data files (CSV datasets son muy grandes)
+*.csv
+data/*.csv
+data/*.json
+
+# Output files
+*_results.json
+*_performance.json
+*_benchmark.json
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.temp
